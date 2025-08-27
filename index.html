@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Legal Third-Party Claims — Process Timeline</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="header">
+        <h1>Legal Third-Party Claims — Process Timeline</h1>
+        <p class="subtitle">Each stage shows who did it, when, and the next assignee. Circles show time: big = cumulative days from start, small = days since previous stage.</p>
+      </header>
+
+      <section class="canvas-section">
+        <svg id="timeline" class="timeline" role="img" aria-label="Claims process timeline"></svg>
+      </section>
+
+      <section class="legend">
+        <div class="legend-item">
+          <span class="circle big"></span>
+          <span>Cumulative days</span>
+        </div>
+        <div class="legend-item">
+          <span class="circle small"></span>
+          <span>Days since previous stage</span>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p>Tip: Update the data in <code>app.js</code> or set <code>window.TIMELINE_DATA</code> before the script loads.</p>
+      </footer>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+  </html>
+
